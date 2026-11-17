@@ -15,7 +15,6 @@
     <a href="about.php">About us</a>
     <a href="location.php">Location</a>
     <a href="#contactus">Contact us</a>
-    <a href="../Klienti/location.php">Location</a>
     <button class="button-69">Sign up</button>
 
   </div>
