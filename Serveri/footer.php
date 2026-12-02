@@ -69,7 +69,7 @@
       <p>info@prishtinaairline.com</p>
     </div>
   </div>
-  <p class="e-drejta"> copy; 2026 Prishtina Airline. All rights reserved.</p>
+  <p class="e-drejta"> 2026 Prishtina Airline. All rights reserved.</p>
 </footer>
 
 <script src="../JS/main.js"></script>

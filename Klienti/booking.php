@@ -1,4 +1,4 @@
-<?php $pageTitle = 'Home'; include '../Serveri/header.php'; ?>
+<?php $pageTitle = 'Book a flight'; include '../Serveri/header.php'; ?>
   <main>
     <section class="booking-hero">
       <h1>Book your flight</h1>
@@ -15,7 +15,7 @@
         <div class="row">
           <div class="field">
             <label for="from">From</label>
-            <select id="from"><option>Prishtina (PRN)</option></select>
+            <select id="from"><option> Prishtina (PRN)</option></select>
           </div>
           <div class="field">
             <label for="to">To</label>
@@ -34,7 +34,7 @@
             <label for="depart">Departure</label>
             <input type="date" id="depart" required>
           </div>
-          <div class="field" id="returnField">
+          <div class="field">
             <label for="return">Return</label>
             <input type="date" id="return">
           </div>
@@ -50,8 +50,6 @@
 
         <button type="submit" class="search-btn">Search flights</button>
       </form>
-
-      <aside class="summary" id="summary" hidden></aside>
     </section>
 
     <section class="booking-section">

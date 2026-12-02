@@ -713,7 +713,7 @@ nav {
   background: #8E1EA2;
   color: white;
   text-align: center;
-  padding: 50px 20px;
+  padding: 150px 20px 70px;
 }
 
 .booking-section {
@@ -743,16 +743,24 @@ nav {
 
 .booking-form .row {
   display: flex;
+  flex-wrap: wrap;
   gap: 15px;
   margin-bottom: 15px;
 }
 
 .booking-form .field {
-  flex: 1;
+  flex: 1 1 200px;
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
+
+.booking-form .field input,
+.booking-form .field select {
+  width: 100%;
+  min-width: 0;
+}
+
 
 .booking-form .field label {
   font-weight: bold;
@@ -792,6 +800,7 @@ nav {
 
 .booking-section .deals {
   display: flex;
+  flex-wrap: wrap;
   gap: 15px;
 }
 
@@ -813,9 +822,13 @@ nav {
   font-size: 22px;
 }
 
-@media (max-width: 700px) {
-  .booking-form .row,
-  .booking-section .deals {
+@media (max-width: 768px) {
+  .booking-hero {
+    padding: 110px 16px 50px;
+  }
+
+  .booking-form .trip-type {
     flex-direction: column;
+    gap: 8px;
   }
 }
