@@ -22,3 +22,25 @@ if (hamburger && menu) {
     }
   });
 }
+
+ const password = document.getElementById('password');
+    const confirmPassword = document.getElementById('confirm');
+
+    function checkMatch() {
+      confirmPassword.setCustomValidity(
+        password.value !== confirmPassword.value ? 'Passwords do not match' : ''
+      );
+    }
+
+    password.addEventListener('input', checkMatch);
+    confirmPassword.addEventListener('input', checkMatch);
+
+    const input = document.getElementById("password");
+const butoni = document.getElementById("butoni");
+
+butoni.addEventListener("click", () => {
+  const fshehur = input.type === "password";
+  input.type = fshehur ? "text" : "password";
+  butoni.textContent = fshehur ? "🙈" : "👁️";
+  butoni.setAttribute("aria-label", fshehur ? "Fshih fjalëkalimin" : "Shfaq fjalëkalimin");
+});

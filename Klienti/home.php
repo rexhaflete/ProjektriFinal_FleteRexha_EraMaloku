@@ -5,7 +5,7 @@
     <div class="hero-text">
       <h1>Fly with Prishtina Airline</h1>
       <p>Discover Kosova and the world from the heart of the Balkans</p>
-      <a href="#" class="hero-btn">Book now</a>
+      <a href="booking.php" class="hero-btn">Book now</a>
     </div>
   </section>
 
@@ -26,7 +26,7 @@
           <h3>London</h3>
           <p>Direct flights, 3h 10min</p>
           <span class="dest-price">from €79</span>
-          <a href="#" class="dest-btn">Book now</a>
+          <a href="booking.php" class="dest-btn">Book now</a>
         </div>
       </article>
       <article class="dest-card">
@@ -35,7 +35,7 @@
           <h3>Zurich</h3>
           <p>Direct flights, 2h 20min</p>
           <span class="dest-price">from €59</span>
-          <a href="#" class="dest-btn">Book now</a>
+          <a href="booking.php" class="dest-btn">Book now</a>
         </div>
       </article>
       <article class="dest-card">
@@ -44,7 +44,7 @@
           <h3>Istanbul</h3>
           <p>Direct flights, 1h 50min</p>
           <span class="dest-price">from €49</span>
-          <a href="#" class="dest-btn">Book now</a>
+          <a href="booking.php" class="dest-btn">Book now</a>
         </div>
       </article>
     </div>
