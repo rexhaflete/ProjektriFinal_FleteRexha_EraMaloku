@@ -19,8 +19,11 @@
         </div>
 
         <div class="form-group">
-          <label for="password">Password</label>
-          <input type="password" id="password" name="password" placeholder="Enter your password" minlength="6" required>
+            <label for="password">Password</label>
+            <div class="fusha">
+              <input type="password" id="password" name="password" placeholder="Enter your password" minlength="6" required>
+              <button type="button" id="butoni" aria-label="Shfaq fjalekalimin">👁️</button>
+            </div>
         </div>
 
         <label class="remember">
@@ -34,5 +37,15 @@
       <p class="auth-switch">Don't have an account? <a href="signup.php">Sign up</a></p>
     </section>
   </main>
+  <script src="../JS/login.js">const input = document.getElementById("password");
+    const butoni = document.getElementById("butoni");
+
+    butoni.addEventListener("click", () => {
+      const fshehur = input.type === "password";
+      input.type = fshehur ? "text" : "password";
+      butoni.textContent = fshehur ? "🙈" : "👁️";
+      butoni.setAttribute("aria-label", fshehur ? "Fshih fjalëkalimin" : "Shfaq fjalëkalimin");
+    });
+    </script>
 </body>
 </html>

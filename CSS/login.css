@@ -130,6 +130,24 @@ a:hover {
   transition: opacity .3s;
 }
 
+.fusha {
+  position: relative;
+}
+.fusha input {
+  width: 100%;
+  padding-right: 40px;
+  box-sizing: border-box;
+}
+.fusha button {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 18px;
+}
 .auth-btn:hover {
   opacity: .8;
 }

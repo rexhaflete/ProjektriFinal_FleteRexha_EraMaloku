@@ -34,3 +34,13 @@ if (hamburger && menu) {
 
     password.addEventListener('input', checkMatch);
     confirmPassword.addEventListener('input', checkMatch);
+
+    const input = document.getElementById("password");
+const butoni = document.getElementById("butoni");
+
+butoni.addEventListener("click", () => {
+  const fshehur = input.type === "password";
+  input.type = fshehur ? "text" : "password";
+  butoni.textContent = fshehur ? "🙈" : "👁️";
+  butoni.setAttribute("aria-label", fshehur ? "Fshih fjalëkalimin" : "Shfaq fjalëkalimin");
+});
