@@ -1,10 +1,11 @@
-<!DOCTYPE html>
+
+  <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../CSS/style.css">
-    <title> Prishtina Airline</title>
+    <title>Prishtina Airline</title>
 </head>
 <body>
   <nav>
@@ -13,20 +14,7 @@
       <span>Prishtina Airline</span>
     </a>
 
-  <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
-
-  <div class="ancors" id="menu">
-    <a href="home.php">Home</a>
-    <a href="about.php">About us</a>
-    <a href="location.php">Location</a>
-    <a href="#contactus">Contact us</a>
-    <button class="button-69">Sign up</button>
-
-  </div>
+    <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
       <span></span>
       <span></span>
       <span></span>
@@ -41,3 +29,8 @@
       <button class="button-69" type="button"><a href="signup.php">Sign up</a></button>
     </div>
   </nav>
+
+
+
+
+  
