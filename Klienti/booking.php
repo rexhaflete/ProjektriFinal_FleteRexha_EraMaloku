@@ -1,34 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Book a flight | Prishtina Airline</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="top-bar">
-    <a class="brand" href="home.php">✈ Prishtina Airline</a>
-    <nav>
-      <ul class="nav-menu">
-        <li><a href="home.php">Home</a></li>
-        <li><a href="about.php">About us</a></li>
-        <li><a href="booking.php" class="active">Book a flight</a></li>
-        <li><a href="location.php">Location</a></li>
-        <li><a href="contact.php">Contact us</a></li>
-        <li><a href="signup.php" class="signup">Sign up</a></li>
-      </ul>
-    </nav>
-  </header>
-
+<?php $pageTitle = 'Home'; include '../Serveri/header.php'; ?>
   <main>
-    <section class="book-hero">
+    <section class="booking-hero">
       <h1>Book your flight</h1>
       <p>Choose your destination and find the best price.</p>
     </section>
 
-    <section class="book-section">
-      <form class="book-form" id="bookForm">
+    <section class="booking-section">
+      <form class="booking-form" id="bookingForm">
         <div class="trip-type">
           <label><input type="radio" name="trip" value="round" checked> Round trip</label>
           <label><input type="radio" name="trip" value="oneway"> One way</label>
@@ -76,7 +54,7 @@
       <aside class="summary" id="summary" hidden></aside>
     </section>
 
-    <section class="book-section">
+    <section class="booking-section">
       <h2>Popular deals</h2>
       <div class="deals">
         <article class="deal"><h3>Zurich</h3><p>from <strong>89€</strong></p></article>
@@ -87,9 +65,4 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; 2026 Prishtina Airline · Prishtina, Kosovo</p>
-  </footer>
-  <script src="js/book.js"></script>
-</body>
-</html>
+  <?php include '../Serveri/footer.php'; ?>
