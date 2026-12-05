@@ -23,24 +23,33 @@ if (hamburger && menu) {
   });
 }
 
- const password = document.getElementById('password');
-    const confirmPassword = document.getElementById('confirm');
+const password = document.getElementById('password');
+const confirmPassword = document.getElementById('confirm');
 
-    function checkMatch() {
-      confirmPassword.setCustomValidity(
-        password.value !== confirmPassword.value ? 'Passwords do not match' : ''
-      );
-    }
+if (password && confirmPassword) {
+  const checkMatch = () => {
+    confirmPassword.setCustomValidity(
+      password.value !== confirmPassword.value ? 'Passwords do not match' : ''
+    );
+  };
 
-    password.addEventListener('input', checkMatch);
-    confirmPassword.addEventListener('input', checkMatch);
+  password.addEventListener('input', checkMatch);
+  confirmPassword.addEventListener('input', checkMatch);
+}
 
-    const input = document.getElementById("password");
-const butoni = document.getElementById("butoni");
+const toggleButton = document.getElementById('butoni');
 
-butoni.addEventListener("click", () => {
-  const fshehur = input.type === "password";
-  input.type = fshehur ? "text" : "password";
-  butoni.textContent = fshehur ? "🙈" : "👁️";
-  butoni.setAttribute("aria-label", fshehur ? "Fshih fjalëkalimin" : "Shfaq fjalëkalimin");
-});
+if (password && toggleButton) {
+  const eyeOpen = '\u{1F441}\uFE0F';
+  const eyeClosed = '\u{1F648}';
+
+  toggleButton.addEventListener('click', () => {
+    const hidden = password.type === 'password';
+    password.type = hidden ? 'text' : 'password';
+    toggleButton.textContent = hidden ? eyeClosed : eyeOpen;
+    toggleButton.setAttribute(
+      'aria-label',
+      hidden ? 'Fshih fjalëkalimin' : 'Shfaq fjalëkalimin'
+    );
+  });
+}

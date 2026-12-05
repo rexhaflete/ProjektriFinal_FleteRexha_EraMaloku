@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../CSS/login.css">
 </head>
 <body>
+  <p><a href="index.php">Back to home</a></p>
   <main class="auth-main">
     <section class="auth-card">
       <h1>Welcome back</h1>
@@ -37,15 +38,6 @@
       <p class="auth-switch">Don't have an account? <a href="signup.php">Sign up</a></p>
     </section>
   </main>
-  <script src="../JS/login.js">const input = document.getElementById("password");
-    const butoni = document.getElementById("butoni");
-
-    butoni.addEventListener("click", () => {
-      const fshehur = input.type === "password";
-      input.type = fshehur ? "text" : "password";
-      butoni.textContent = fshehur ? "🙈" : "👁️";
-      butoni.setAttribute("aria-label", fshehur ? "Fshih fjalëkalimin" : "Shfaq fjalëkalimin");
-    });
-    </script>
+  <script src="../JS/main.js"></script>
 </body>
 </html>

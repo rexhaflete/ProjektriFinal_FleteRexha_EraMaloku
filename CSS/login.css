@@ -18,6 +18,17 @@ body {
   background-color: var(--pink-3);
   color: #2a1f33;
   line-height: 1.6;
+  text-decoration: none;
+}
+
+p a {
+  color: var(--blue-2);
+  font-weight: 600;
+  text-decoration: none;
+}
+p a:hover {
+  color: var(--purple);
+  text-decoration: none;
 }
 
 a {
@@ -147,7 +158,13 @@ a:hover {
   background: none;
   cursor: pointer;
   font-size: 18px;
+  transition: transform 0.15s ease;
 }
+
+.fusha button:hover {
+  transform: translateY(-50%) scale(1.4);
+}
+
 .auth-btn:hover {
   opacity: .8;
 }

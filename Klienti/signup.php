@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../CSS/signup.css">
 </head>
 <body>
+  <p><a href="index.php">Back to home</a></p>
   <main class="auth-main">
     <section class="auth-card">
       <h1>Create your account</h1>
