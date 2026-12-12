@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="../CSS/login.css">
 </head>
 <body>
-  <p><a href="index.php">Back to home</a></p>
+  <p><a href="home.php">Back to home</a></p>
   <main class="auth-main">
     <section class="auth-card">
       <h1>Welcome back</h1>
@@ -26,7 +26,6 @@
               <button type="button" id="butoni" aria-label="Shfaq fjalekalimin">👁️</button>
             </div>
         </div>
-
         <label class="remember">
           <input type="checkbox" name="remember">
           <span>Remember me</span>

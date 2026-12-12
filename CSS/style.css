@@ -31,7 +31,7 @@ body {
 }
 
 a {
-  color: #8e0849;
+  color: #ffd9eb;
   text-decoration: none;
 }
 
@@ -84,6 +84,7 @@ nav {
   display: flex;
   align-items: center;
   gap: 32px;
+  color: #fff;
 }
 
 .button-69 {

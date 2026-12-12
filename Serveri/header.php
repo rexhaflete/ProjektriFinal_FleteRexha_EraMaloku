@@ -29,8 +29,3 @@
       <button class="button-69" type="button"><a href="signup.php">Sign up</a></button>
     </div>
   </nav>
-
-
-
-
-  
